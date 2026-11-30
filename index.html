@@ -1,0 +1,138 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#0d1117">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="icon-192.png">
+<title>Links</title>
+<style>
+  :root{
+    --bg:#0d1117; --card:#161b22; --card-active:#1c2430; --line:#232a33;
+    --fg:#e6edf3; --dim:#8b949e;
+  }
+  *{box-sizing:border-box}
+  html,body{margin:0;background:var(--bg);color:var(--fg);
+    font:16px/1.45 system-ui,-apple-system,"Segoe UI",Roboto,Ubuntu,sans-serif;
+    -webkit-text-size-adjust:100%;}
+  body{
+    padding: calc(14px + env(safe-area-inset-top)) 14px calc(28px + env(safe-area-inset-bottom));
+    max-width:960px;margin:0 auto;
+  }
+  h1{font-size:12px;letter-spacing:.09em;text-transform:uppercase;font-weight:650;
+    color:var(--dim);margin:22px 4px 8px}
+  h1:first-of-type{margin-top:2px}
+  .grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+  @media (min-width:560px){ .grid{grid-template-columns:repeat(3,minmax(0,1fr))} }
+  @media (min-width:840px){ .grid{grid-template-columns:repeat(4,minmax(0,1fr))} }
+  a{
+    display:flex;align-items:center;gap:11px;min-height:60px;padding:10px 12px;
+    border-radius:12px;background:var(--card);border:1px solid var(--line);
+    color:var(--fg);text-decoration:none;
+    -webkit-tap-highlight-color:transparent;
+    transition:background .08s,transform .08s;
+  }
+  a:active{background:var(--card-active);transform:scale(.985)}
+  .badge{
+    flex:0 0 34px;height:34px;border-radius:9px;display:grid;place-items:center;
+    font-weight:750;font-size:16px;color:#0d1117;
+  }
+  .txt{min-width:0;display:flex;flex-direction:column}
+  .name{font-size:15px;font-weight:600;line-height:1.25;
+    overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+  .host{font-size:11px;color:var(--dim);overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+</style>
+</head>
+<body>
+
+<h1>Claude &amp; coding</h1>
+<div class="grid">
+  <a href="https://r.naa.gg/r/Claude/">
+    <span class="badge" style="background:#d97757">C</span>
+    <span class="txt"><span class="name">Claude</span><span class="host">r/Claude</span></span>
+  </a>
+  <a href="https://r.naa.gg/r/ClaudeCode/">
+    <span class="badge" style="background:#d97757">C</span>
+    <span class="txt"><span class="name">Claude Code</span><span class="host">r/ClaudeCode</span></span>
+  </a>
+  <a href="https://r.naa.gg/r/ClaudeAI/hot">
+    <span class="badge" style="background:#d97757">C</span>
+    <span class="txt"><span class="name">Claude AI</span><span class="host">r/ClaudeAI</span></span>
+  </a>
+  <a href="https://r.naa.gg/r/opencode">
+    <span class="badge" style="background:#58a6ff">O</span>
+    <span class="txt"><span class="name">opencode</span><span class="host">r/opencode</span></span>
+  </a>
+  <a href="https://r.naa.gg/r/opencodeCLI/">
+    <span class="badge" style="background:#58a6ff">O</span>
+    <span class="txt"><span class="name">opencode CLI</span><span class="host">r/opencodeCLI</span></span>
+  </a>
+  <a href="https://r.naa.gg/r/OrcaADE">
+    <span class="badge" style="background:#58a6ff">O</span>
+    <span class="txt"><span class="name">OrcaADE</span><span class="host">r/OrcaADE</span></span>
+  </a>
+</div>
+
+<h1>Game dev</h1>
+<div class="grid">
+  <a href="https://r.naa.gg/r/ClaudeGameDev/hot">
+    <span class="badge" style="background:#3fb950">C</span>
+    <span class="txt"><span class="name">Claude Game Dev</span><span class="host">r/ClaudeGameDev</span></span>
+  </a>
+  <a href="https://r.naa.gg/r/aigamedev">
+    <span class="badge" style="background:#3fb950">A</span>
+    <span class="txt"><span class="name">AI Game Dev</span><span class="host">r/aigamedev</span></span>
+  </a>
+  <a href="https://r.naa.gg/r/vibecoding/">
+    <span class="badge" style="background:#3fb950">V</span>
+    <span class="txt"><span class="name">Vibe coding</span><span class="host">r/vibecoding</span></span>
+  </a>
+</div>
+
+<h1>Models &amp; chat</h1>
+<div class="grid">
+  <a href="https://r.naa.gg/r/OpenAI/hot">
+    <span class="badge" style="background:#a371f7">O</span>
+    <span class="txt"><span class="name">OpenAI</span><span class="host">r/OpenAI</span></span>
+  </a>
+  <a href="https://r.naa.gg/r/ChatGPT/hot">
+    <span class="badge" style="background:#a371f7">C</span>
+    <span class="txt"><span class="name">ChatGPT</span><span class="host">r/ChatGPT</span></span>
+  </a>
+  <a href="https://r.naa.gg/r/GeminiAI/hot">
+    <span class="badge" style="background:#a371f7">G</span>
+    <span class="txt"><span class="name">Gemini</span><span class="host">r/GeminiAI</span></span>
+  </a>
+  <a href="https://r.naa.gg/r/LocalLLaMA">
+    <span class="badge" style="background:#a371f7">L</span>
+    <span class="txt"><span class="name">LocalLLaMA</span><span class="host">r/LocalLLaMA</span></span>
+  </a>
+  <a href="https://r.naa.gg/r/huggingface/hot">
+    <span class="badge" style="background:#a371f7">H</span>
+    <span class="txt"><span class="name">Hugging Face</span><span class="host">r/huggingface</span></span>
+  </a>
+  <a href="https://r.naa.gg/r/LLMDevs">
+    <span class="badge" style="background:#a371f7">L</span>
+    <span class="txt"><span class="name">LLM Devs</span><span class="host">r/LLMDevs</span></span>
+  </a>
+  <a href="https://r.naa.gg/r/AI_Agents">
+    <span class="badge" style="background:#a371f7">A</span>
+    <span class="txt"><span class="name">AI Agents</span><span class="host">r/AI_Agents</span></span>
+  </a>
+</div>
+
+<h1>Hardware</h1>
+<div class="grid">
+  <a href="https://r.naa.gg/r/hardware">
+    <span class="badge" style="background:#f0883e">H</span>
+    <span class="txt"><span class="name">Hardware</span><span class="host">r/hardware</span></span>
+  </a>
+</div>
+
+</body>
+</html>
